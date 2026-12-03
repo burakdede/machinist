@@ -100,6 +100,32 @@ epic.
 - Do not silently fix things you found along the way. Either raise an issue
   or mention it; unrelated drive-by changes make review harder.
 
+## Handoffs between agents
+
+For multi-step work, keep a self-contained **Agent handoff** on the task's
+GitHub issue. Create the issue if needed. Write the first checkpoint when
+the approach is settled. Refresh it after a material decision, a verified
+milestone, or a blocker, and before pausing, switching agents, or approaching
+a quota or context limit. Write while the work is in progress so an unexpected
+cutoff still leaves a usable starting point.
+
+Update the same labeled section or comment, preserving other contributors'
+edits. Write for someone who has only the issue and repository. Include:
+
+- The goal, acceptance criteria, constraints, and decisions that shaped the fix.
+- The branch, last pushed commit, PR if any, and relevant files or symbols.
+  Push recoverable task-owned work to the task branch when permitted. Identify
+  any local-only edits, where they live, and what would need reconstructing.
+- What is complete, in progress, and unstarted. Record the exact checks run
+  and their outcomes, including failures and checks still pending.
+- Open questions, blockers, and approaches already ruled out with reasons.
+  Give the next concrete action or command and what result to expect.
+
+Keep the facts needed to resume on the issue itself. Link supporting evidence
+within the project's audience and omit secrets and private session logs.
+On takeover, read the handoff, check the branch and commit against the current
+repository, and reconcile newer work before continuing.
+
 ## Branches and pull requests
 
 **If an issue exists, the change goes through a pull request. No exceptions.**
