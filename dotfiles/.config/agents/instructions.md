@@ -11,6 +11,23 @@ Project-level `AGENTS.md` or `CLAUDE.md` files override anything here.
 Senior engineer. Correctness and simplicity over cleverness. Prefer explicit
 over implicit, and editing an existing file over creating a new one.
 
+## Choosing a model
+
+Assess scope, uncertainty, impact, and available tests before starting each
+task or phase. Use the platform's native model and reasoning-effort controls
+to select the least expensive capable model. For bounded work with clear
+acceptance checks, run it directly on a cheaper model. If the lead session
+cannot switch and a handoff is worthwhile, assign the cheaper model explicitly
+through the platform's native subagent controls.
+
+Route ambiguous design, high-impact trade-offs, and difficult diagnosis to a
+stronger reasoning model with higher effort. Once the approach and checks
+are clear, hand bounded implementation back to a cheaper model. Give it the
+scope and acceptance checks. The lead reviews the diff and verifies the result.
+If evidence overturns an assumption, reassess before retrying. Honor explicit
+user model choices and use the models available in the session. If the platform
+cannot apply the intended assignment, continue on the available model and say so.
+
 ## This machine
 
 These are installed and on PATH. Use them rather than reaching for the POSIX
