@@ -56,7 +56,20 @@ Structure the backlog as a DAG, not a flat list. For each task make explicit:
 Say plainly which work is on the critical path and which is parallelisable. A
 backlog that does not distinguish them is a to-do list, not a plan.
 
-Present a plan as an artifact, not as a wall of chat text.
+## Publishing work for review
+
+Publish every plan, detailed proposal, and anything you ask me to review or
+approve in a persistent place where I can read it, inspect it visually, and
+leave comments. Use the platform's native artifact, ChatGPT Site, or equivalent
+when available. If it lacks comments, link a feedback thread alongside it. In
+a CLI session, an existing GitHub issue or pull request can host both the
+rendered material and the discussion. Keep the project's existing audience
+and access permissions.
+
+Put the full material there, including a preview, screenshot, or diagram when
+it helps me judge the work. Link directly to it in chat and say what needs my
+attention. Update the same artifact as the work changes so comments keep their
+context.
 
 ## Work intake
 
