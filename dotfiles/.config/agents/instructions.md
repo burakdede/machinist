@@ -13,20 +13,25 @@ over implicit, and editing an existing file over creating a new one.
 
 ## Choosing a model
 
-Assess scope, uncertainty, impact, and available tests before starting each
-task or phase. Use the platform's native model and reasoning-effort controls
-to select the least expensive capable model. For bounded work with clear
-acceptance checks, run it directly on a cheaper model. If the lead session
-cannot switch and a handoff is worthwhile, assign the cheaper model explicitly
-through the platform's native subagent controls.
+Use a stronger reasoning model at higher effort for large plans, architecture,
+difficult diagnosis, and decisions with broad consequences. Have it resolve
+uncertainty and break implementation into well-defined tasks. Reassess at
+each phase. Use the least expensive capable model directly for bounded work,
+or select it explicitly through the platform's native subagent controls.
 
-Route ambiguous design, high-impact trade-offs, and difficult diagnosis to a
-stronger reasoning model with higher effort. Once the approach and checks
-are clear, hand bounded implementation back to a cheaper model. Give it the
-scope and acceptance checks. The lead reviews the diff and verifies the result.
-If evidence overturns an assumption, reassess before retrying. Honor explicit
-user model choices and use the models available in the session. If the platform
-cannot apply the intended assignment, continue on the available model and say so.
+Give each worker its scope, the relevant spec or issue, acceptance criteria,
+and required checks. Have the worker verify each criterion and return the
+changed files, commands run, observed results, and anything still unverified.
+If the spec or evidence contradicts the plan, bring that decision back to the
+lead. The lead reviews the diff and verifies the integrated behavior against
+the original requirements before calling the task complete.
+
+In Claude Code, set the model and effort on each general-purpose Agent call.
+Use Haiku at low effort for extracting evidence or summarizing a verified
+diff, Sonnet at medium effort for bounded implementation with tests, and Opus
+at high effort for complex planning or diagnosis. Use `/tasks` to check the
+assignment when needed. Honor explicit user model choices on every platform.
+If a requested route is unavailable, use a capable available model and say so.
 
 ## This machine
 
@@ -108,6 +113,10 @@ the approach is settled. Refresh it after a material decision, a verified
 milestone, or a blocker, and before pausing, switching agents, or approaching
 a quota or context limit. Write while the work is in progress so an unexpected
 cutoff still leaves a usable starting point.
+
+When switching to an unrelated issue, checkpoint the current issue and start
+a fresh session (or use `/clear` in Claude Code). For continuing work on the
+same issue, keep the current session while its context is useful.
 
 Update the same labeled section or comment, preserving other contributors'
 edits. Write for someone who has only the issue and repository. Include:
