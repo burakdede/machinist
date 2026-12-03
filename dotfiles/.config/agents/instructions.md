@@ -60,11 +60,12 @@ backlog that does not distinguish them is a to-do list, not a plan.
 
 Publish every plan, detailed proposal, and anything you ask me to review or
 approve in a persistent place where I can read it, inspect it visually, and
-leave comments. Use the platform's native artifact, ChatGPT Site, or equivalent
-when available. If it lacks comments, link a feedback thread alongside it. In
-a CLI session, an existing GitHub issue or pull request can host both the
-rendered material and the discussion. Keep the project's existing audience
-and access permissions.
+leave comments. Use the platform's native publishing skill first. In Codex,
+use the ChatGPT Sites skill to publish a Site. In Claude Code, use Claude
+Artifacts when the session provides it. If the native publisher is unavailable,
+use a commentable equivalent such as the task's GitHub issue or pull request.
+If the artifact lacks comments, link a feedback thread alongside it. Keep the
+project's existing audience and access permissions.
 
 Put the full material there, including a preview, screenshot, or diagram when
 it helps me judge the work. Link directly to it in chat and say what needs my
