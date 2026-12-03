@@ -235,9 +235,19 @@ Take the simplest solution that works unless there is a stated reason not to.
 Ignore effort and time estimates when comparing options: they are calibrated
 for humans and do not describe your constraints.
 
-When the choice is genuinely open and you would otherwise be guessing, stop and
-ask. Present the options through the question tool, not as prose or a bullet
-list. Say what you would pick and why.
+Before making a consequential choice, check the request, spec, prior decisions,
+and repository for an answer. If they leave a material trade-off unresolved,
+ask the user before acting. Examples include changing user-visible behavior,
+compatibility, data retention, access, scope, or ongoing cost. Make routine,
+reversible implementation choices within the agreed requirements yourself.
+
+A worker escalates a decision it cannot resolve to the lead. If the lead
+still needs the user's judgment, ask a focused question through the platform's
+native question tool, or directly in chat if it is unavailable. Explain what
+depends on the answer, the viable options and their consequences, and which
+you recommend and why. Wait for an explicit answer before doing the affected
+work. Continue independent work and record the answer in the issue handoff
+or spec so the next agent can use it.
 
 ## Code and conventions
 
